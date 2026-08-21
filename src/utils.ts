@@ -36,7 +36,7 @@ export function getGitBlameConfig(): GitBlameConfig {
 	const cfg = vscode.workspace.getConfiguration('gitblame');
 
 	return {
-		mergeCommitLines: cfg.get('mergeCommitLines', false),
+		mergeCommitLines: cfg.get('mergeCommitLines', true),
 		highlightChangedLines: cfg.get('highlightChangedLines', false),
 		showCommitNumber: cfg.get('showCommitNumber', false),
 		dateFormatStyle: validateConfigEnum(cfg, VALID_DATEFORMATSTYLES, 'dateFormatStyle', defaultDateFormatStyle),

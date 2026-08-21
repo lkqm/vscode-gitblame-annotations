@@ -10,8 +10,8 @@ Display git blame in editor gutter like JetBrains IDEs or GitLens.
 
 ## Usage
 1. Install `Git Blame Annotations` extension.
-2. Right-click menu on line numbers.
-3. Click "Annotate with Git Blame" or "Close Annotations".
+2. Click the comment icon in the top-right corner of the editor to toggle blame annotations.
+3. Right-click menu on line numbers to show/hide annotations.
 4. Hover annotation view commit detail.
 
 ## Configuration
