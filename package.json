@@ -28,11 +28,13 @@
             },
             {
                 "command": "git.blame.show",
-                "title": "Annotate with Git Blame"
+                "title": "Annotate with Git Blame",
+                "icon": "$(comment)"
             },
             {
                 "command": "git.blame.hide",
-                "title": "Close Annotations"
+                "title": "Close Annotations",
+                "icon": "$(comment-discussion-quote)"
             },
             {
                 "command": "git.blame.viewLineHistory",
@@ -48,6 +50,18 @@
                 {
                     "command": "git.blame.hide",
                     "when": "gitblame.hideMenuState"
+                }
+            ],
+            "editor/title": [
+                {
+                    "command": "git.blame.show",
+                    "when": "gitblame.showMenuState",
+                    "group": "navigation@100"
+                },
+                {
+                    "command": "git.blame.hide",
+                    "when": "gitblame.hideMenuState",
+                    "group": "navigation@100"
                 }
             ]
         },
@@ -95,7 +109,7 @@
                 },
                 "gitblame.mergeCommitLines": {
                     "type": "boolean",
-                    "default": false,
+                    "default": true,
                     "description": "Show annotation only on the first line of each commit block, leaving subsequent lines blank."
                 },
                 "gitblame.highlightChangedLines": {
